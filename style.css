@@ -1,0 +1,194 @@
+/* Body */
+body {
+    background-color: #F8F4FC;
+    color: #222222;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: #5C3A99;
+    color: #FFFFFF;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    margin: 0 0 10px 0;
+}
+
+/* Navbar inside header */
+nav {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column; /* Stacks the rows vertically: 1-5, then 6-10, etc. */
+    gap: 12px;              /* Spacing between the rows */
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-group {
+    display: flex;
+    flex-wrap: wrap;        /* Lets links wrap safely if opened on a small phone screen */
+    gap: 18px;              /* Spacing between the text links inside each row */
+    background-color: rgba(255, 255, 255, 0.1); 
+    padding: 8px 14px;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Element Headers */
+h2 {
+    background-color: #5C3A99;
+    color: #FFFFFF;
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Element Data */
+section p {
+    background-color: #FFDE93;
+    color: #111111;
+    padding: 10px 15px;
+    margin: 6px 0;
+    border-radius: 4px;
+}
+
+/* Highlight labels */
+strong {
+    color: #B56C00;
+}
+
+/* Divider */
+hr {
+    border: 0;
+    height: 1px;
+    background: #D1C4E9;
+    margin: 30px 0;
+}
+
+/* Footer */
+footer {
+    background-color: #5C3A99;
+    color: #FFFFFF; 
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* CTA Button on Homepage */
+.cta-button {
+    display: inline-block;
+    background-color: #FFDE93;  /* Matches your beautiful element gold */
+    color: #5C3A99;             /* Matches your header purple for high contrast text */
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 6px;         /* Matches your h2 border-radius */
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 15px;
+    border: 2px solid transparent;
+    transition: all 0.2s ease;  /* Makes the hover transition smooth */
+}
+
+/* Hover Effect */
+.cta-button:hover {
+    background-color: #5C3A99;  /* Inverts to purple on hover */
+    color: #FFFFFF;             /* Text turns white */
+    border: 2px solid #FFDE93;  /* Adds a gold outline */
+    cursor: pointer;
+}
+
+/* Move the CTA Button to the Center */
+
+#cta-button-holder {
+    text-align: center;
+}
+
+/* Quiz Layout styling */
+.quiz-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.quiz-intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.quiz-card {
+    background-color: #FFFFFF;
+    border: 2px solid #D1C4E9;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.quiz-card h3 {
+    margin-top: 0;
+    color: #5C3A99;
+}
+
+.quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* Style the buttons to look like gold cards */
+.quiz-btn {
+    background-color: #FFDE93;
+    color: #111111;
+    border: none;
+    padding: 12px;
+    text-align: left;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.quiz-btn:hover:not(:disabled) {
+    background-color: #5C3A99;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+/* Style when buttons are locked after clicking */
+.quiz-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Style the Reset Quiz Button */
+#reset-btn {
+    background-color: #5C3A99; /* Deep purple block theme */
+    color: #FFFFFF;
+    border: 2px solid transparent;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+#reset-btn:hover {
+    background-color: #FFDE93; /* Transitions to matching gold background layout */
+    color: #5C3A99;
+    border: 2px solid #5C3A99;
+    cursor: pointer;
+}

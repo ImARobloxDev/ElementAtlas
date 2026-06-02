@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElementAtlas | Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>ElementAtlas 🔬</h1>
+            <p class="tagline">Test Your Element Knowledge!</p>
+            <a href="home.html">Home</a>
+            <a href="main.html">Explore Elements</a> 
+            <a href="quiz.html">Quiz</a>
+        </nav>
+    </header>
+
+    <main class="quiz-container">
+        <h2>Element Mastery Challenge</h2>
+        <p class="quiz-intro">Click an option to see if you got it right!</p>
+
+                <!-- Question 1 -->
+        <div class="quiz-card">
+            <h3>Question 1: What is the atomic symbol for Lithium?</h3>
+            <div class="quiz-options">
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>L</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, true)"><span>Li</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>Lt</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>Lm</span></button>
+            </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="quiz-card">
+            <h3>Question 2: Which element was discovered by H. Cavendish in 1776?</h3>
+            <div class="quiz-options">
+                <button class="quiz-btn" onclick="checkAnswer(this, true)"><span>Hydrogen</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>Helium</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>Oxygen</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>Carbon</span></button>
+            </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="quiz-card">
+            <h3>Question 3: What is the atomic number of Titanium?</h3>
+            <div class="quiz-options">
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>20</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>21</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, true)"><span>22</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>25</span></button>
+            </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="quiz-card">
+            <h3>Question 4: What element has the atomic symbol 'Fe'?</h3>
+            <div class="quiz-options">
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>Fluorine</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, true)"><span>Iron</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>Potassium</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>Calcium</span></button>
+            </div>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="quiz-card">
+            <h3>Question 5: Who is credited with discovering Cobalt in 1735?</h3>
+            <div class="quiz-options">
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>H. Davy</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>J.G. Gahn</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, true)"><span>G. Brandt</span></button>
+                <button class="quiz-btn" onclick="checkAnswer(this, false)"><span>Unknown</span></button>
+            </div>
+        </div>
+
+        
+        <!-- Numeric Grading System Scoreboard -->
+        <div id="quiz-scoreboard" style="text-align: center; margin-top: 30px; display: none;">
+            <hr>
+            <h2 style="background-color: #5C3A99; color: white; padding: 10px; border-radius: 6px;">Quiz Completed!</h2>
+            
+            <!-- This will print the score like: Final Score: 2 / 3 -->
+            <p style="font-size: 2rem; font-weight: bold; color: #5C3A99; margin: 15px 0 5px 0;">
+                Final Score: <span id="points-earned">0</span> / <span id="points-possible">3</span>
+            </p>
+            
+            <!-- This will print the percentage like: (66%) -->
+            <p id="percentage-display" style="font-size: 1.3rem; font-weight: bold; color: #B56C00; margin-bottom: 15px;"></p>
+            
+            <!-- Feedback message -->
+            <p id="grade-message" style="font-size: 1.1rem; font-style: italic; color: #222222;"></p>
+
+            <!-- THE RESET BUTTON LINK -->
+            <button id="reset-btn" onclick="resetQuiz()">Try Again 🔄</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>ElementAtlas © 2026</p>
+    </footer>
+    <script src="quiz.js"></script>
+</body>
+</html>
